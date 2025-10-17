@@ -1,0 +1,48 @@
+body {
+  background: radial-gradient(circle at top, #1a093a, #000);
+  color: white;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.crystal-ball {
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle at center, #7b2ff7, #f107a3);
+  border-radius: 50%;
+  box-shadow: 0 0 40px #f107a3, 0 0 80px #7b2ff7;
+  margin: 20px auto;
+  transition: all 0.3s ease-in-out;
+}
+
+.crystal-ball.active {
+  animation: glow 1.5s infinite alternate;
+}
+
+@keyframes glow {
+  from { box-shadow: 0 0 40px #f107a3, 0 0 80px #7b2ff7; }
+  to { box-shadow: 0 0 80px #7b2ff7, 0 0 120px #f107a3; }
+}
+
+button {
+  background: linear-gradient(90deg, #f107a3, #7b2ff7);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  color: white;
+  cursor: pointer;
+  font-size: 1.1em;
+  margin-top: 15px;
+}
+
+.fortune-text {
+  margin-top: 20px;
+  font-size: 1.2em;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
